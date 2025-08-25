@@ -21,10 +21,10 @@ public class ResponseDto {
     )
     private String statusMsg;
 
-    public ResponseDto(String statusCode, String statusMsg) {
-        this.statusCode = statusCode;
-        this.statusMsg = statusMsg;
-    }
+//    public ResponseDto(String statusCode, String statusMsg) {
+//        this.statusCode = statusCode;
+//        this.statusMsg = statusMsg;
+//    }
 
     public String getStatusCode() {
         return statusCode;
